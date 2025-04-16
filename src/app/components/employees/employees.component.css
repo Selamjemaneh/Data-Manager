@@ -1,0 +1,34 @@
+mat-icon[color="primary"] {
+    color: #1976d2 !important; /* Blue (default primary color) */
+  }
+  
+  mat-icon[color="warn"] {
+    color: #d32f2f !important; /* Red (default warn color) */
+  }
+
+  ::ng-deep .custom-snackbar {
+    background-color: #0069d9 !important; 
+    color: white !important; /* ✅ White text */
+    font-weight: bold;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 12px 20px;
+    margin-top: 50px !important; /* ✅ Adds margin from top */
+  
+    /* Remove default borders and padding */
+    border: none !important; /* Remove borders */
+    box-shadow: none !important; /* Remove box shadow */
+  }
+  
+  ::ng-deep .mat-snack-bar-container {
+    box-shadow: none !important; /* Remove box shadow */
+    border-radius: 8px !important; /* Apply border radius to container as well */
+  }
+  
+  ::ng-deep .mat-snack-bar {
+    box-shadow: none !important; /* Remove box shadow from snackbar */
+    border-radius: 8px !important; /* Apply border radius to snackbar */
+  }
+  
+  
